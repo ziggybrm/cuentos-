@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Aprendamos con Cuentos</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #a8e6cf, #ffd3b6);
+  text-align: center;
+  margin: 0;
+}
+header {
+  background-color: #ff8b94;
+  padding: 20px;
+  color: white;
+  font-size: 28px;
+}
+section {
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px auto;
+  width: 80%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #6c5ce7;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #4834d4;
+}
+</style>
+</head>
+<body>
+
+<header>
+📚 ¡Aprendamos con Cuentos! ✨
+</header>
+
+<section>
+  <div class="card">
+    <h2>🐢 La liebre y la tortuga</h2>
+    <p>
+      Había una vez una liebre muy rápida que siempre se burlaba de una tortuga por ser lenta.
+      Un día, la tortuga la retó a una carrera. La liebre aceptó y comenzó corriendo muy rápido,
+      pero se confió tanto que decidió dormir. Mientras tanto, la tortuga siguió caminando sin parar
+      y finalmente ganó la carrera.
+    </p>
+    <p><strong>Moraleja:</strong> La constancia vence la rapidez.</p>
+  </div>
+
+  <div class="card">
+    <h2>🎮 Juego 1: Verdadero o Falso</h2>
+    <p>¿La liebre ganó la carrera?</p>
+    <button onclick="respuesta(false)">Verdadero</button>
+    <button onclick="respuesta(true)">Falso</button>
+    <p id="resultado1"></p>
+  </div>
+
+  <div class="card">
+    <h2>🦁 El león y el ratón</h2>
+    <p>
+      Un león atrapó a un pequeño ratón, pero decidió dejarlo libre.
+      Días después, el león quedó atrapado en una red y el ratón lo ayudó
+      mordiendo las cuerdas hasta liberarlo.
+    </p>
+    <p><strong>Moraleja:</strong> No subestimes a los demás.</p>
+  </div>
+
+  <div class="card">
+    <h2>🎮 Juego 2: Opción múltiple</h2>
+    <p>¿Quién ayudó al león?</p>
+    <button onclick="respuesta2('a')">Un elefante</button>
+    <button onclick="respuesta2('b')">Un ratón</button>
+    <button onclick="respuesta2('c')">Un pájaro</button>
+    <p id="resultado2"></p>
+  </div>
+
+  <div class="card">
+    <h2>⭐ Dato curioso</h2>
+    <p>Las fábulas son cuentos cortos que siempre dejan una enseñanza o moraleja.</p>
+  </div>
+</section>
+
+<script>
+function respuesta(correcto) {
+  const resultado = document.getElementById("resultado1");
+  if (correcto) {
+    resultado.innerHTML = "✅ ¡Correcto!";
+  } else {
+    resultado.innerHTML = "❌ Intenta otra vez";
+  }
+}
+
+function respuesta2(opcion) {
+  const resultado = document.getElementById("resultado2");
+  if (opcion === 'b') {
+    resultado.innerHTML = "🎉 ¡Muy bien!";
+  } else {
+    resultado.innerHTML = "❌ Ups, intenta otra vez";
+  }
+}
+</script>
+
+</body>
+</html>
